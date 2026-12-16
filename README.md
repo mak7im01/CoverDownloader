@@ -65,3 +65,15 @@
 **Прозрачность иконки**
 * Прозрачность иконки в неактивном состоянии (5–100%)
 * По умолчанию: 70%
+
+<img width="395" height="395" alt="CoverDownloader_1" src="https://github.com/user-attachments/assets/b5fb0544-fc98-4386-8a65-245383ac17ad" />
+
+<img width="395" height="395" alt="CoverDownloader_2" src="https://github.com/user-attachments/assets/d2f09348-4e41-4065-ae0f-d278d1509c42" />
+
+<img width="531" height="525" alt="CoverDownloader_3" src="https://github.com/user-attachments/assets/f33b04ea-2a83-4ebb-ac6e-3916f61b3c8f" />
+
+<img width="531" height="72" alt="CoverDownloader_4" src="https://github.com/user-attachments/assets/71a9213f-2541-48f7-83ad-b03bdbcdc948" />
+
+<img width="531" height="525" alt="CoverDownloader_5" src="https://github.com/user-attachments/assets/803888db-d36e-494b-aae7-624ab102a523" />
+
+<img width="531" height="72" alt="CoverDownloader_6" src="https://github.com/user-attachments/assets/db592b70-752e-498a-a659-41641a82670f" />
